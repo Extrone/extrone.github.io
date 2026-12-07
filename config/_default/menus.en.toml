@@ -16,8 +16,8 @@ pageRef = "games"
 weight = 1
 
 [[main]]
-name = "Docs"
-pageRef = "docs"
+name = "Plugins"
+pageRef = "plugins"
 weight = 2
 
 [[main]]
