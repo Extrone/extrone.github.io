@@ -11,32 +11,26 @@
 # ordered by weight from lowest to highest.
 
 [[main]]
-  name = "Projects"
-  weight = 1
+name = "Games"
+pageRef = "games"
+weight = 1
 
 [[main]]
-  name = "Games"
-  pageRef = "games"
-  weight = 1
-  parent = "Projects"
+name = "Docs"
+pageRef = "docs"
+weight = 2
 
 [[main]]
-  name = "Plugins"
-  pageRef = "plugins"
-  weight = 2
-  parent = "Projects"
+name = "Posts"
+pageRef = "posts"
+weight = 3
 
 [[main]]
-  name = "Posts"
-  pageRef = "posts"
-  weight = 3
+name = "About"
+pageRef = "about"
+weight = 4
 
 [[main]]
-  name = "About"
-  pageRef = "about"
-  weight = 4
-
-[[main]]
-  name = "Contact"
-  pageRef = "contact"
-  weight = 5
+name = "Contact"
+pageRef = "contact"
+weight = 5
