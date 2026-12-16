@@ -625,25 +625,43 @@ table {
 }
 
 nav {
-    gap: 0px;
+    gap: 2px;
 }
 
-nav a span {
+nav a {
     background: transparent;
     color: white;
     padding: 2px 10px 5px 10px;
-    border-radius: 8px;
+    border-radius: 4px;
+    transition: .2s;
 }
 
 nav button {
     padding: 2px 6px 3px 6px;
 }
 
-.active {
-    background: rgba(var(--color-primary-800), 50%);
-    color: white;
+nav a:hover {
+    transform: scale(1.1);
+    transition: 0.1s;
+}
+
+nav a:active {
+    transform: scale(0.95);
+    transition: 0.1s;
+}
+
+nav > a > .active,
+nav > div > a > .active {
     text-decoration: none;
+    transition: 0.2s;
+}
+
+nav a:has(.active) {
+    background: rgba(var(--color-primary-800), 70%);
+    color: rgba(var(--color-neutral-100));
+    box-shadow: 0 4px 14px rgba(var(--color-primary-800), 70%);
     backdrop-filter: blur(4px);
+    transition: 0.2s;
 }
 
 @media only screen and (max-width: 852px) {

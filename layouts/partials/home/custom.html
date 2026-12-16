@@ -94,6 +94,7 @@
 </article>
 {{ if where .Site.RegularPages "Type" "in" .Site.Params.mainSections }}
 <section>
+  <div style="height: 220px;"></div>
   {{ partial "recent-articles/main.html" . }}
 </section>
 {{ end }}
