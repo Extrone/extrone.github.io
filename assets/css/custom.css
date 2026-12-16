@@ -75,6 +75,15 @@ section:has(#search-results) {
     background-color: transparent;
 }
 
+mark {
+    font-weight: 600;
+    padding: 0px 8px 3px 8px;
+    border-radius: 4px;
+    color: white;
+    background: rgba(var(--color-primary-100), 10%);
+    backdrop-filter: blur(12px);
+}
+
 .home-page-buttons {
     margin: 0 auto;
     width: fit-content;

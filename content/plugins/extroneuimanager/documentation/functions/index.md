@@ -18,7 +18,7 @@ unrealengineversions:
 ---
 
 ## Initialize Extrone UI Manager
-Initializes **Extrone UI Manager Subsystem** and registers default layers
+Initializes <mark>Extrone UI Manager Subsystem</mark> and registers default layers
 
 ![*Screenshot of Initialize Extrone UI Manager Blueprint Node*](nodes/InitializeExtroneUIManagerBFL.png)
 
