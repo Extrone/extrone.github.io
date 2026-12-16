@@ -634,13 +634,13 @@ table {
 }
 
 nav {
-    gap: 2px;
+    gap: 8px;
 }
 
 nav a {
     background: transparent;
     color: white;
-    padding: 2px 10px 5px 10px;
+    padding: 1px 6px 3px 6px;
     border-radius: 4px;
     transition: .2s;
 }
@@ -650,8 +650,10 @@ nav button {
 }
 
 nav a:hover {
+    background: rgba(var(--color-primary-200), 30%);
+    backdrop-filter: blur(4px);
     transform: scale(1.1);
-    transition: 0.1s;
+    transition: 0.2s;
 }
 
 nav a:active {
