@@ -637,7 +637,7 @@ table {
     gap: 8px;
 }
 
-.main-menu a {
+.main-menu nav a {
     background: transparent;
     color: white;
     padding: 1px 6px 3px 6px;
@@ -645,28 +645,28 @@ table {
     transition: .2s;
 }
 
-.main-menu button {
+.main-menu nav button {
     padding: 2px 6px 3px 6px;
 }
 
-.main-menu a:hover {
+.main-menu nav a:hover {
     background: rgba(var(--color-primary-200), 10%);
     backdrop-filter: blur(4px);
     transform: scale(1.1);
     transition: 0.2s;
 }
 
-.main-menu a:active {
+.main-menu nav a:active {
     transform: scale(0.95);
     transition: 0.1s;
 }
 
-.main-menu .active {
+.main-menu nav .active {
     text-decoration: none;
     transition: 0.2s;
 }
 
-.main-menu a:has(.active) {
+.main-menu nav a:has(.active) {
     background: rgba(var(--color-primary-800), 70%);
     color: rgba(var(--color-neutral-100));
     box-shadow: 0 4px 14px rgba(var(--color-primary-800), 70%);
