@@ -633,11 +633,11 @@ table {
     backdrop-filter: blur(24px);
 }
 
-nav {
+.main-menu nav {
     gap: 8px;
 }
 
-nav a {
+.main-menu a {
     background: transparent;
     color: white;
     padding: 1px 6px 3px 6px;
@@ -645,29 +645,28 @@ nav a {
     transition: .2s;
 }
 
-nav button {
+.main-menu button {
     padding: 2px 6px 3px 6px;
 }
 
-nav a:hover {
-    background: rgba(var(--color-primary-200), 30%);
+.main-menu a:hover {
+    background: rgba(var(--color-primary-200), 10%);
     backdrop-filter: blur(4px);
     transform: scale(1.1);
     transition: 0.2s;
 }
 
-nav a:active {
+.main-menu a:active {
     transform: scale(0.95);
     transition: 0.1s;
 }
 
-nav > a > .active,
-nav > div > a > .active {
+.main-menu .active {
     text-decoration: none;
     transition: 0.2s;
 }
 
-nav a:has(.active) {
+.main-menu a:has(.active) {
     background: rgba(var(--color-primary-800), 70%);
     color: rgba(var(--color-neutral-100));
     box-shadow: 0 4px 14px rgba(var(--color-primary-800), 70%);
