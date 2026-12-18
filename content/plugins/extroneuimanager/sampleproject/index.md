@@ -17,6 +17,11 @@ unrealengineversions:
 showTableOfContents: false
 customWordCount: false
 customReadingTime: false
+replyByEmail: false
+showAuthor: false
+showDate: false
+showZenMode: false
+showPagination: false
 ---
 <br>
 {{< button href="https://drive.google.com/drive/folders/1Jaw_iwY0F5nY0qAwFnFBEqng0wsdcz23" target="_blank" >}}
@@ -25,8 +30,8 @@ Sample Projects {{< icon "download" >}}
 
 ## Accessing the Sample Project
 
-1. Make sure Extrone UI Manager Plugin is installed in your desired engine version (follow the [Getting Started](../documentation/gettingstarted/) guide if needed).
-2. Use the **Sample Projects** button above to access Google Drive with the Sample Projects.
+1. Make sure Extrone UI Manager Plugin is installed in your desired engine version (follow the <mark>[Getting Started](../documentation/gettingstarted/)</mark> guide if needed).
+2. Use the **<mark>Sample Projects** button above to access Google Drive with the Sample Projects.
 3. Download the Sample Project for your engine version following.
-4. Extract **UIManagerSample_[Version_Number].Zip**.
-5. Open **UIManagerSample.uproject** inside Extracted Folder.
+4. Extract **<mark>UIManagerSample_[Version_Number].Zip</mark>**.
+5. Open **<mark>UIManagerSample.uproject</mark>** inside Extracted Folder.
